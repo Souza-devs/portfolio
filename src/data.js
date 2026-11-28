@@ -1,17 +1,273 @@
-export const translations={pt:{navStack:'Tecnologias',navAbout:'Sobre',navWork:'Projetos',navJourney:'Trajetória',navContact:'Contato',heroTag:'ENGENHARIA · SOFTWARE · HARDWARE',greeting:'OLÁ, MUNDO! EU SOU',heroDesc:'Graduando em Engenharia de Computação na UFS. Construindo soluções entre software, hardware e inteligência artificial.',explore:'Explorar projetos',roleTag:'MINHA ÁREA',roleDesc:'DESENVOLVIMENTO DE SISTEMAS · ESTUDANTE · MAKER · DEVELOPER',avatarNote:'AVATAR 3D / V.06',scroll:'ROLE PARA EXPLORAR',aboutTitle:'Curiosidade que vira <em>código.</em>',about1:'Sou Eduardo Souza Guimarães, graduando em Engenharia de Computação pela Universidade Federal de Sergipe (UFS), monitor de matemática e desenvolvedor de sistemas com formação complementar pelo Senac, Code.org e HarvardX.',about2:'Minha trajetória combina experiências profissionais, projetos acadêmicos, software, sistemas digitais e cibersegurança. Atualmente, integro as áreas de Projetos e RH de uma liga acadêmica de hardware e participo do desenvolvimento do DietIA.',about3:'Fora do código, gosto de música, guitarra, jogos, musculação e boxe. Tecnologia, matemática e filosofia são alguns dos meus interesses.',metric1:'ENG. DE COMPUTAÇÃO / 2025 — ATUAL',metric2:'EXPERIÊNCIAS DE ESTÁGIO',metric3:'CURIOSIDADE PARA APRENDER',workTitle:'Ideias em <em>construção.</em>',workIntro:'Projetos autorais, colaborativos e acadêmicos explorando diferentes paradigmas, tecnologias e problemas.',stackTitle:'Minha caixa de <em>ferramentas.</em>',learning:'Foco atual: C++ e bancos de dados.',journeyTitle:'Uma trajetória em <em>evolução.</em>',interests:'Interesses',interestsTitle:'Além do <em>código.</em>',contactTitle:'Vamos construir<br><em>algo juntos?</em>',contactDesc:'Aberto a conversas sobre tecnologia, projetos e oportunidades de colaboração.',email:'Enviar e-mail',copy:'Copiar e-mail',copied:'E-mail copiado!',back:'VOLTAR AO TOPO ↑',repo:'Ver repositório ↗',ongoing:'Em desenvolvimento',personal:'Autoral',team:'Em equipe',academic:'Acadêmico',language:'Linguagens de programação',web:'Desenvolvimento web',hardware:'Hardware e sistemas digitais',tools:'Ferramentas e estudos',menu:'Abrir menu',theme:'Alternar tema'},en:{navStack:'Technologies',navAbout:'About',navWork:'Projects',navJourney:'Journey',navContact:'Contact',heroTag:'ENGINEERING · SOFTWARE · HARDWARE',greeting:'HELLO, WORLD! I’M',heroDesc:'Computer Engineering student at UFS. Building solutions across software, hardware and artificial intelligence.',explore:'Explore projects',roleTag:'MY FIELD',roleDesc:'SYSTEMS DEVELOPMENT · STUDENT · MAKER · DEVELOPER',avatarNote:'3D AVATAR / V.02',scroll:'SCROLL TO EXPLORE',aboutTitle:'Turning curiosity into <em>code.</em>',about1:'I’m Eduardo Souza Guimarães, a Computer Engineering undergraduate at the Federal University of Sergipe (UFS), a mathematics tutor and a systems developer with additional training from Senac, Code.org and HarvardX.',about2:'My journey brings together professional experience, academic projects, software, digital systems and cybersecurity. I currently work in Projects and HR at a hardware academic league and contribute to DietIA.',about3:'Away from code, I enjoy music, guitar, games, strength training and boxing. Technology, mathematics and philosophy are some of my interests.',metric1:'COMPUTER ENGINEERING / 2025 — PRESENT',metric2:'INTERNSHIP EXPERIENCES',metric3:'CURIOSITY TO KEEP LEARNING',workTitle:'Ideas in <em>the making.</em>',workIntro:'Personal, collaborative and academic projects exploring different paradigms, technologies and problems.',stackTitle:'My technical <em>toolbox.</em>',learning:'Currently focused on C++ and databases.',journeyTitle:'A journey of <em>growth.</em>',interests:'Interests',interestsTitle:'Beyond the <em>code.</em>',contactTitle:'Let’s build<br><em>something together?</em>',contactDesc:'Open to conversations about technology, projects and opportunities to collaborate.',email:'Send an email',copy:'Copy email',copied:'Email copied!',back:'BACK TO TOP ↑',repo:'View repository ↗',ongoing:'In development',personal:'Personal',team:'Team project',academic:'Academic',language:'Programming languages',web:'Web development',hardware:'Hardware & digital systems',tools:'Tools & studies',menu:'Open menu',theme:'Toggle theme'}};
-export const projects=[
-{title:'No Distraction',type:'personal',status:'ongoing',art:'focus',tags:['AI','Productivity','Digital wellbeing'],pt:'Software autoral concebido para ajudar o usuário a focar nos estudos, trabalhos e lazer longe das telas. A proposta utiliza IA para resumir notificações e classificá-las por urgência e importância.',en:'Personal software designed to support focus during study, work and offline leisure. The concept uses AI to summarize notifications and rank them by urgency and importance.'},
-{title:'DietIA',type:'team',status:'ongoing',art:'diet',tags:['AI','Health tech','Software'],pt:'Software desenvolvido em equipe com proposta de auxiliar no planejamento alimentar, acompanhamento de macro e micronutrientes, calorias e treinos, com IA e integração com profissionais.',en:'Collaborative software designed to support meal planning, macro and micronutrient tracking, calories and workouts, with AI and integration with professionals.'},
-{title:'Space Invaders',type:'personal',art:'game',tags:['JavaScript','Game development'],pt:'Projeto de jogo inspirado no clássico arcade, explorando lógica de programação e desenvolvimento de jogos.',en:'Game project inspired by the arcade classic, exploring programming logic and game development.',url:'https://github.com/EdmSouza/Project-SpaceInvaders'},
-{title:'Processador / CPU',type:'academic',art:'chip',tags:['Verilog','Digital systems'],pt:'Projeto de implementação de um processador em Verilog, explorando arquitetura de computadores e sistemas digitais.',en:'Processor implementation project in Verilog, exploring computer architecture and digital systems.'},
-{title:'Olimpíadas',type:'academic',art:'data',tags:['C','Data processing'],pt:'Projeto em C envolvendo lógica de programação e processamento de informações sobre as Olimpíadas.',en:'C project involving programming logic and processing Olympic data.',url:'https://github.com/EdmSouza/Projeto-Olimpiadas-PI-C-'},
-{title:'Algorithms & Paradigms',type:'academic',art:'code',tags:['Python','C','Haskell','Go'],pt:'Projetos particulares e universitários de algoritmos, estruturas de dados e diferentes paradigmas de programação.',en:'Personal and university projects in algorithms, data structures and different programming paradigms.'}];
-export const stack=[['language',['C','C++ (learning)','Python','Go','Java','Haskell']],['web',['HTML','CSS','JavaScript']],['hardware',['Verilog','VHDL','Assembly']],['tools',['Docker','Git','GitHub','Databases (learning)']]];
-export const timeline=[{date:'2026',title:'HarvardX',pt:'Cursos complementares em Ciência da Computação e Cibersegurança.',en:'Additional coursework in Computer Science and Cybersecurity.'},{date:'2025 —',title:'Universidade Federal de Sergipe (UFS)',pt:'Graduação em Engenharia de Computação.',en:'Undergraduate degree in Computer Engineering.'},{date:'current',title:'Liga Acadêmica de Hardware',titleEn:'Hardware Academic League',pt:'Atuação nas áreas de Projetos e Recursos Humanos.',en:'Member of the Projects and Human Resources areas.'},{date:'2023',title:'Senac · Code.org',pt:'Formação complementar em desenvolvimento de sistemas e programação.',en:'Additional training in systems development and programming.'},{date:'2022 — 2024',title:'MPBA · INSS · Web Class',pt:'Experiências de estágio no Ministério Público do Estado da Bahia, INSS e Web Class. Atividades ao longo do período: atendimento ao público, documentação, planilhas, desenvolvimento e manutenção de computadores.',en:'Internships at the Bahia State Public Prosecutor’s Office, INSS and Web Class. Activities across the period included public service, documentation, spreadsheets, development and computer maintenance.'},{date:'unknown',title:'Monitoria de Matemática · Certificação em inglês',titleEn:'Mathematics tutoring · English certification',pt:'Experiências e formação complementar.',en:'Additional experience and qualifications.'}];
-export const interests={pt:['Música','Guitarra','Jogos','Musculação','Boxe','Tecnologia','Matemática','Filosofia'],en:['Music','Guitar','Gaming','Strength training','Boxing','Technology','Mathematics','Philosophy']};
+export const translations = {
+  pt: {
+    navStack: "Tecnologias",
+    navAbout: "Sobre",
+    navWork: "Projetos",
+    navJourney: "Trajetória",
+    navContact: "Contato",
+    heroTag: "ENGENHARIA · SOFTWARE · HARDWARE",
+    greeting: "OLÁ, MUNDO! EU SOU",
+    heroDesc:
+      "Graduando em Engenharia de Computação na UFS. Construindo soluções entre software, hardware e inteligência artificial.",
+    explore: "Explorar projetos",
+    roleTag: "MINHA ÁREA",
+    roleDesc: "DESENVOLVIMENTO DE SISTEMAS · ESTUDANTE · MAKER · DEVELOPER",
+    avatarNote: "AVATAR 3D / V.06",
+    scroll: "ROLE PARA EXPLORAR",
+    aboutTitle: "Curiosidade que vira <em>código.</em>",
+    about1:
+      "Sou Eduardo Souza Guimarães, graduando em Engenharia de Computação pela Universidade Federal de Sergipe (UFS), monitor de matemática e desenvolvedor de sistemas com formação complementar pelo Senac, Code.org e HarvardX.",
+    about2:
+      "Minha trajetória combina experiências profissionais, projetos acadêmicos, software, sistemas digitais e cibersegurança. Atualmente, integro as áreas de Projetos e RH de uma liga acadêmica de hardware e Robótica (CoreTech) e participo do desenvolvimento do DietIA.",
+    about3:
+      "Fora do código, gosto de música, guitarra, jogos, musculação e boxe. Tecnologia, matemática e filosofia são alguns dos meus interesses.",
+    metric1: "ENG. DE COMPUTAÇÃO / 2025 — ATUAL",
+    metric2: "EXPERIÊNCIAS DE ESTÁGIO",
+    metric3: "CURIOSIDADE PARA APRENDER",
+    workTitle: "Ideias em <em>construção.</em>",
+    workIntro:
+      "Projetos autorais, colaborativos e acadêmicos explorando diferentes paradigmas, tecnologias e problemas.",
+    stackTitle: "Minha caixa de <em>ferramentas.</em>",
+    learning: "Foco atual: C++ e bancos de dados.",
+    journeyTitle: "Uma trajetória em <em>evolução.</em>",
+    interests: "Interesses",
+    interestsTitle: "Além do <em>código.</em>",
+    contactTitle: "Vamos construir<br><em>algo juntos?</em>",
+    contactDesc:
+      "Aberto a conversas sobre tecnologia, projetos e oportunidades de colaboração.",
+    email: "Enviar e-mail",
+    copy: "Copiar e-mail",
+    copied: "E-mail copiado!",
+    back: "VOLTAR AO TOPO ↑",
+    repo: "Ver repositório ↗",
+    ongoing: "Em desenvolvimento",
+    personal: "Autoral",
+    team: "Em equipe",
+    academic: "Acadêmico",
+    language: "Linguagens de programação",
+    web: "Desenvolvimento web",
+    hardware: "Hardware e sistemas digitais",
+    tools: "Ferramentas e estudos",
+    menu: "Abrir menu",
+    theme: "Alternar tema",
+  },
+  en: {
+    navStack: "Technologies",
+    navAbout: "About",
+    navWork: "Projects",
+    navJourney: "Journey",
+    navContact: "Contact",
+    heroTag: "ENGINEERING · SOFTWARE · HARDWARE",
+    greeting: "HELLO, WORLD! I’M",
+    heroDesc:
+      "Computer Engineering student at UFS. Building solutions across software, hardware and artificial intelligence.",
+    explore: "Explore projects",
+    roleTag: "MY FIELD",
+    roleDesc: "SYSTEMS DEVELOPMENT · STUDENT · MAKER · DEVELOPER",
+    avatarNote: "3D AVATAR / V.02",
+    scroll: "SCROLL TO EXPLORE",
+    aboutTitle: "Turning curiosity into <em>code.</em>",
+    about1:
+      "I’m Eduardo Souza Guimarães, a Computer Engineering undergraduate at the Federal University of Sergipe (UFS), a mathematics tutor and a systems developer with additional training from Senac, Code.org and HarvardX.",
+    about2:
+      "My journey brings together professional experience, academic projects, software, digital systems and cybersecurity. I currently work in Projects and HR at a Hardware and Robotics Academic League (CoreTech) and contribute to DietIA.",
+    about3:
+      "Away from code, I enjoy music, guitar, games, strength training and boxing. Technology, mathematics and philosophy are some of my interests.",
+    metric1: "COMPUTER ENGINEERING / 2025 — PRESENT",
+    metric2: "INTERNSHIP EXPERIENCES",
+    metric3: "CURIOSITY TO KEEP LEARNING",
+    workTitle: "Ideas in <em>the making.</em>",
+    workIntro:
+      "Personal, collaborative and academic projects exploring different paradigms, technologies and problems.",
+    stackTitle: "My technical <em>toolbox.</em>",
+    learning: "Currently focused on C++ and databases.",
+    journeyTitle: "A journey of <em>growth.</em>",
+    interests: "Interests",
+    interestsTitle: "Beyond the <em>code.</em>",
+    contactTitle: "Let’s build<br><em>something together?</em>",
+    contactDesc:
+      "Open to conversations about technology, projects and opportunities to collaborate.",
+    email: "Send an email",
+    copy: "Copy email",
+    copied: "Email copied!",
+    back: "BACK TO TOP ↑",
+    repo: "View repository ↗",
+    ongoing: "In development",
+    personal: "Personal",
+    team: "Team project",
+    academic: "Academic",
+    language: "Programming languages",
+    web: "Web development",
+    hardware: "Hardware & digital systems",
+    tools: "Tools & studies",
+    menu: "Open menu",
+    theme: "Toggle theme",
+  },
+};
+export const projects = [
+  {
+    title: "No Distraction",
+    type: "personal",
+    status: "ongoing",
+    art: "focus",
+    tags: ["AI", "Productivity", "Digital wellbeing"],
+    pt: "Software autoral concebido para ajudar o usuário a focar nos estudos, trabalhos e lazer longe das telas. A proposta utiliza IA para resumir notificações e classificá-las por urgência e importância.",
+    en: "Personal software designed to support focus during study, work and offline leisure. The concept uses AI to summarize notifications and rank them by urgency and importance.",
+  },
+  {
+    title: "DietIA",
+    type: "team",
+    status: "ongoing",
+    art: "diet",
+    tags: ["AI", "Health tech", "Software"],
+    pt: "Software desenvolvido em equipe com proposta de auxiliar no planejamento alimentar, acompanhamento de macro e micronutrientes, calorias e treinos, com IA e integração com profissionais.",
+    en: "Collaborative software designed to support meal planning, macro and micronutrient tracking, calories and workouts, with AI and integration with professionals.",
+  },
+  {
+    title: "Space Invaders",
+    type: "personal",
+    art: "game",
+    tags: ["JavaScript", "Game development"],
+    pt: "Projeto de jogo inspirado no clássico arcade, explorando lógica de programação e desenvolvimento de jogos.",
+    en: "Game project inspired by the arcade classic, exploring programming logic and game development.",
+    url: "https://github.com/EdmSouza/Project-SpaceInvaders",
+  },
+  {
+    title: "Processador / CPU",
+    type: "academic",
+    art: "chip",
+    tags: ["Verilog", "Digital systems"],
+    pt: "Projeto de implementação de um processador em Verilog, explorando arquitetura de computadores e sistemas digitais.",
+    en: "Processor implementation project in Verilog, exploring computer architecture and digital systems.",
+  },
+  {
+    title: "Olimpíadas",
+    type: "academic",
+    art: "data",
+    tags: ["C", "Data processing"],
+    pt: "Projeto em C envolvendo lógica de programação e processamento de informações sobre as Olimpíadas.",
+    en: "C project involving programming logic and processing Olympic data.",
+    url: "https://github.com/EdmSouza/Projeto-Olimpiadas-PI-C-",
+  },
+  {
+    title: "Algorithms & Paradigms",
+    type: "academic",
+    art: "code",
+    tags: ["Python", "C", "Haskell", "Go"],
+    pt: "Projetos particulares e universitários de algoritmos, estruturas de dados e diferentes paradigmas de programação.",
+    en: "Personal and university projects in algorithms, data structures and different programming paradigms.",
+  },
+];
+export const stack = [
+  ["language", ["C", "C++ (learning)", "Python", "Go", "Java", "Haskell"]],
+  ["web", ["HTML", "CSS", "JavaScript"]],
+  ["hardware", ["Verilog", "VHDL", "Assembly"]],
+  ["tools", ["Docker", "Git", "GitHub", "Databases (learning)"]],
+];
+export const timeline = [
+  {
+    date: "2026",
+    title: "HarvardX",
+    pt: "Cursos complementares em Ciência da Computação e Cibersegurança.",
+    en: "Additional coursework in Computer Science and Cybersecurity.",
+  },
+  {
+    date: "2025 —",
+    title: "Universidade Federal de Sergipe (UFS)",
+    pt: "Graduação em Engenharia de Computação.",
+    en: "Undergraduate degree in Computer Engineering.",
+  },
+  {
+    date: "current",
+    title: "Liga Acadêmica de Hardware",
+    titleEn: "Hardware Academic League",
+    pt: "Atuação nas áreas de Projetos e Recursos Humanos.",
+    en: "Member of the Projects and Human Resources areas.",
+  },
+  {
+    date: "2023",
+    title: "Senac · Code.org",
+    pt: "Formação complementar em desenvolvimento de sistemas e programação.",
+    en: "Additional training in systems development and programming.",
+  },
+  {
+    date: "2022 — 2024",
+    title: "MPBA · INSS · Web Class",
+    pt: "Experiências de estágio no Ministério Público do Estado da Bahia, INSS e Web Class. Atividades ao longo do período: atendimento ao público, documentação, planilhas, desenvolvimento e manutenção de computadores.",
+    en: "Internships at the Bahia State Public Prosecutor’s Office, INSS and Web Class. Activities across the period included public service, documentation, spreadsheets, development and computer maintenance.",
+  },
+  {
+    date: "unknown",
+    title: "Monitoria de Matemática · Certificação em inglês",
+    titleEn: "Mathematics tutoring · English certification",
+    pt: "Experiências e formação complementar.",
+    en: "Additional experience and qualifications.",
+  },
+];
+export const interests = {
+  pt: [
+    "Música",
+    "Guitarra",
+    "Jogos",
+    "Musculação",
+    "Boxe",
+    "Tecnologia",
+    "Matemática",
+    "Filosofia",
+  ],
+  en: [
+    "Music",
+    "Guitar",
+    "Gaming",
+    "Strength training",
+    "Boxing",
+    "Technology",
+    "Mathematics",
+    "Philosophy",
+  ],
+};
 
-Object.assign(translations.pt,{navHardware:'Hardware',hardwareTitle:'Por dentro do <em>silício.</em>',hardwareIntro:'Uma visão interativa do encapsulamento de um processador, inspirada no meu interesse por arquitetura de computadores e sistemas digitais.',cpuDrag:'ARRASTE PARA GIRAR',cpuReset:'Reiniciar ↺',cpuInspect:'EXPLORE AS CAMADAS',cpuExplode:'Vista explodida',cpuNote:'MODELO CONCEITUAL · NÃO REPRESENTA O CIRCUITO VERILOG REAL',projectHint:'DESLIZE PARA EXPLORAR / 06 PROJETOS'});
-Object.assign(translations.en,{navHardware:'Hardware',hardwareTitle:'Inside the <em>silicon.</em>',hardwareIntro:'An interactive view of a processor package, inspired by my interest in computer architecture and digital systems.',cpuDrag:'DRAG TO ROTATE',cpuReset:'Reset ↺',cpuInspect:'EXPLORE THE LAYERS',cpuExplode:'Exploded view',cpuNote:'CONCEPTUAL MODEL · NOT THE ACTUAL VERILOG CIRCUIT',projectHint:'SWIPE TO EXPLORE / 06 PROJECTS'});
+Object.assign(translations.pt, {
+  navHardware: "Hardware",
+  hardwareTitle: "Por dentro do <em>silício.</em>",
+  hardwareIntro:
+    "Uma visão interativa do encapsulamento de um processador, inspirada no meu interesse por arquitetura de computadores e sistemas digitais.",
+  cpuDrag: "ARRASTE PARA GIRAR",
+  cpuReset: "Reiniciar ↺",
+  cpuInspect: "EXPLORE AS CAMADAS",
+  cpuExplode: "Vista explodida",
+  cpuNote: "MODELO CONCEITUAL · NÃO REPRESENTA O CIRCUITO VERILOG REAL",
+  projectHint: "DESLIZE PARA EXPLORAR / 06 PROJETOS",
+});
+Object.assign(translations.en, {
+  navHardware: "Hardware",
+  hardwareTitle: "Inside the <em>silicon.</em>",
+  hardwareIntro:
+    "An interactive view of a processor package, inspired by my interest in computer architecture and digital systems.",
+  cpuDrag: "DRAG TO ROTATE",
+  cpuReset: "Reset ↺",
+  cpuInspect: "EXPLORE THE LAYERS",
+  cpuExplode: "Exploded view",
+  cpuNote: "CONCEPTUAL MODEL · NOT THE ACTUAL VERILOG CIRCUIT",
+  projectHint: "SWIPE TO EXPLORE / 06 PROJECTS",
+});
 
-Object.assign(translations.pt,{certTitle:'Formação complementar & certificações.',certHarvard:'Cursos complementares em Ciência da Computação e Cibersegurança.',certSenac:'Formação em Desenvolvimento de Sistemas.',certCode:'Formação complementar em tecnologia e programação.',certEnglish:'Inglês',certEnglishDesc:'Certificação em língua inglesa.',resumeRequest:'Currículo disponível sob solicitação.'});
-Object.assign(translations.en,{certTitle:'Additional education & certifications.',certHarvard:'Additional coursework in Computer Science and Cybersecurity.',certSenac:'Systems development training.',certCode:'Additional training in technology and programming.',certEnglish:'English',certEnglishDesc:'English language certification.',resumeRequest:'Résumé available upon request.'});
+Object.assign(translations.pt, {
+  certTitle: "Formação complementar & certificações.",
+  certHarvard:
+    "Cursos complementares em Ciência da Computação e Cibersegurança.",
+  certSenac: "Formação em Desenvolvimento de Sistemas.",
+  certCode: "Formação complementar em tecnologia e programação.",
+  certEnglish: "Inglês",
+  certEnglishDesc: "Certificação em língua inglesa.",
+  resumeRequest: "Currículo disponível sob solicitação.",
+});
+Object.assign(translations.en, {
+  certTitle: "Additional education & certifications.",
+  certHarvard: "Additional coursework in Computer Science and Cybersecurity.",
+  certSenac: "Systems development training.",
+  certCode: "Additional training in technology and programming.",
+  certEnglish: "English",
+  certEnglishDesc: "English language certification.",
+  resumeRequest: "Résumé available upon request.",
+});
