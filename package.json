@@ -1,0 +1,26 @@
+{
+  "name": "esg-portfolio",
+  "version": "1.0.0-rc.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "node tools/check-release.mjs && node --test tools/regression.test.mjs",
+    "audit:prod": "npm audit --omit=dev",
+    "check:dist": "node tools/check-dist.mjs",
+    "release:check": "npm run check && npm audit --audit-level=high && npm run build && npm run check:dist"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "gsap": "^3.13.0",
+    "devicon": "2.16.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

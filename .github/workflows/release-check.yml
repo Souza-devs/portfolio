@@ -1,0 +1,22 @@
+name: ESG release verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Require versioned lockfile
+        run: test -f package-lock.json || (echo 'Generate package-lock.json with npm install locally and commit it.'; exit 1)
+      - run: npm ci
+      - run: npm run release:check
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}

@@ -1,0 +1,1 @@
+eduardo-prototype.glb: modelo 3D original procedural, estático, com partes separadas e materiais. Pode ser importado no Blender. O site utiliza a mesma geometria compactada em src/avatar-mesh.js e anima as partes por WebGL; não carrega diretamente o GLB. Sem rig ou animações embutidas neste estágio.
