@@ -18,7 +18,7 @@ export const translations = {
     about1:
       "Sou Eduardo Souza Guimarães, graduando em Engenharia de Computação pela Universidade Federal de Sergipe (UFS), monitor de matemática e desenvolvedor de sistemas com formação complementar pelo Senac, Code.org e HarvardX.",
     about2:
-      "Minha trajetória combina experiências profissionais, projetos acadêmicos, software, sistemas digitais e cibersegurança. Atualmente, integro as áreas de Projetos e RH de uma liga acadêmica de hardware e Robótica (CoreTech) e participo do desenvolvimento do DietIA.",
+      "Minha trajetória combina experiências profissionais, projetos acadêmicos, software, sistemas digitais e cibersegurança. Atualmente, integro as áreas de Projetos e RH da liga acadêmica de Hardware e Robótica (CoreTech) e participo do desenvolvimento do DietIA.",
     about3:
       "Fora do código, gosto de música, guitarra, jogos, musculação e boxe. Tecnologia, matemática e filosofia são alguns dos meus interesses.",
     metric1: "ENG. DE COMPUTAÇÃO / 2025 — ATUAL",
@@ -70,7 +70,7 @@ export const translations = {
     about1:
       "I’m Eduardo Souza Guimarães, a Computer Engineering undergraduate at the Federal University of Sergipe (UFS), a mathematics tutor and a systems developer with additional training from Senac, Code.org and HarvardX.",
     about2:
-      "My journey brings together professional experience, academic projects, software, digital systems and cybersecurity. I currently work in Projects and HR at a Hardware and Robotics Academic League (CoreTech) and contribute to DietIA.",
+      "My journey brings together professional experience, academic projects, software, digital systems and cybersecurity. I currently work in the Projects and HR departments of the Hardware and Robotics Academic League (CoreTech) and contribute to the development of DietIA.",
     about3:
       "Away from code, I enjoy music, guitar, games, strength training and boxing. Technology, mathematics and philosophy are some of my interests.",
     metric1: "COMPUTER ENGINEERING / 2025 — PRESENT",
