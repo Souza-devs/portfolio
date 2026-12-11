@@ -1,70 +1,99 @@
-# ESG. — Interactive Portfolio
+<div align="center">
 
-**Eduardo Souza Guimarães · Engenharia de Computação / UFS**
+<img src="./public/social-card.jpg" alt="ESG. — Eduardo Souza Guimarães" width="100%" />
 
-Portfólio interativo de software e hardware, com identidade monocromática, experiências 3D e conteúdo em português e inglês. Versão 1.0 RC2 — candidata a lançamento, ainda não publicada.
+# Eduardo Souza Guimarães
 
-## Executar
+### Engenharia de Computação · Software · Hardware · Inteligência Artificial
 
-Requisitos: Node.js 22.12+ (ou 20.19+) e npm. Abra a pasta que contém `package.json`.
+Portfólio pessoal de **Eduardo Souza Guimarães**, graduando em Engenharia de
+Computação na **Universidade Federal de Sergipe (UFS)** e fundador da
+**[Souza-devs](https://github.com/Souza-devs)** — uma experiência web imersiva
+com cenas interativas em 3D sobre software, arquitetura de computadores e hardware.
 
-```sh
-npm install
-npm run check
-npm run dev
-```
+[![Site](https://img.shields.io/badge/site-edsg--portfolio.vercel.app-101010?style=for-the-badge&logo=vercel&logoColor=white)](https://edsg-portfolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-EdmSouza-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EdmSouza)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-eduardosguimaraes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardosguimaraes/)
+[![Souza-devs](https://img.shields.io/badge/org-Souza--devs-6e5494?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Souza-devs)
 
-Abra o endereço Local exibido pelo Vite. Para testar produção:
-
-```sh
-npm run build
-npm run preview
-```
-
-A prévia HTML autônoma não utiliza Three.js, GSAP ou Devicon via npm; use o servidor Vite para validar a experiência completa.
-
-## Recursos
-
-- Avatar personalizado (GLB), acompanhamento do cursor, piscadas e navegação contextual; alternativa Canvas/atlas quando WebGL não está disponível.
-- Developer Room, processador interativo em vista explodida e simulador didático de CPU de 8 bits. A CPU didática não representa necessariamente o projeto Verilog do autor.
-- Projetos detalhados, certificações textuais, terminal local e minijogo inspirado em Space Invaders (`play`).
-- Temas claro/escuro, PT/EN, navegação responsiva, GSAP/ScrollTrigger e ícones Devicon.
-- Motion Lab: novos visitantes iniciam com movimento **Ativado** e qualidade **Alta** (limite DPR 1.75, sombras do Estúdio ativadas). Escolhas anteriores salvas no navegador são preservadas. Para respeitar a preferência de acessibilidade do sistema, selecione **Sistema (automático)**; para desempenho adaptativo selecione **Automática** em qualidade. Os controles são independentes.
-- Não há currículo, certificados digitalizados, fotos pessoais de referência, backend, login ou chaves privadas no projeto.
-
-## Arquitetura
-
-| Camada | Arquivos |
-|---|---|
-| Interface e conteúdo | `index.html`, `src/style.css`, `src/data.js`, `src/main.js` |
-| Avatar e movimento | `src/avatar-*.js`, `src/quality.js`, `src/cinematic*.js` |
-| Estúdio e hardware | `src/room*.js`, `src/hardware.js`, `src/cpu-architecture.js` |
-| Projetos e arcade | `src/final-content.js`, `src/terminal.js`, `src/interactive.js` |
-| Build e deploy | `vite.config.js`, `vercel.json`, `tools/` |
-
-## Publicação e validação
-
-1. Execute `npm install`, gere e versione `package-lock.json`; depois use `npm ci` para instalações reproduzíveis.
-2. Execute `npm run release:check` (verificação estática, regressões, auditoria npm com bloqueio a partir de gravidade alta, build e inspeção do conteúdo de dist). Revise também avisos de severidade menor e execute `npm run audit:prod`. Depois rode `npm run preview`.
-3. Configure `SITE_URL` com a origem HTTPS real no ambiente de build. Sem domínio confirmado não há canonical/sitemap/URL absoluta da capa.
-4. Valide a CSP efetiva, gráficos 3D, Lighthouse, navegação e acessibilidade em dispositivos físicos; veja `RELEASE-CHECKLIST.md` e `SECURITY.md`.
-5. A rotina `.github/workflows/release-check.yml` repetirá a verificação no GitHub Actions após o envio do repositório e exige `package-lock.json` versionado. Não faz deploy automático. Publique apenas após esses testes. Configuração Vercel: Vite, build `npm run build`, saída `dist`.
-
-Testes históricos RC1: oito regressões Node aprovadas e prévia Chromium em desktop/mobile simulados, com armazenamento simulado. A tentativa de instalar dependências falhou por DNS (EAI_AGAIN). O proprietário confirmou o build da RC1 após a correção do verificador; instalação, lockfile, build e auditoria real precisam ser repetidos para a RC2.
-
-Não aplicar `npm audit fix --force` sem revisar alterações incompatíveis. A documentação não implica que os testes de dependências e GPU já passaram. Histórico antigo em `CHANGELOG-archive.md`.
+</div>
 
 ---
 
-# English
+## Sobre
 
-**ESG.** is Eduardo Souza Guimarães’s interactive computer engineering portfolio. It features a custom 3D avatar, a developer workstation, an interactive processor and educational 8-bit CPU simulator, a local terminal and an independent arcade minigame. The interface is bilingual, responsive and supports light/dark themes.
+> Curiosidade que vira código.
 
-Run `npm install`, `npm run check` and `npm run dev` in the project directory (Node.js 22.12+ or 20.19+). Use `npm run build` followed by `npm run preview` to test the production bundle.
+Trajetória que combina projetos acadêmicos, software, sistemas digitais e
+cibersegurança — com formação complementar pelo Senac, Code.org e HarvardX,
+atuação nas áreas de Projetos e RH da **CoreTech** (Liga Acadêmica de Hardware
+e Robótica da UFS) e participação no desenvolvimento do **DietIA**.
 
-First-time visitors get enabled motion and high graphics quality. Saved choices are respected. Use Motion Lab to enable system-controlled reduced motion, disable animations or choose adaptive graphics quality. No personal certificates or résumé files are distributed.
+Fora do código: música, guitarra, jogos, musculação e boxe. Tecnologia,
+matemática e filosofia são alguns dos interesses que movem o trabalho.
 
-See `SECURITY.md` and `RELEASE-CHECKLIST.md` for security checks and pre-launch validation. Set the actual HTTPS origin through `SITE_URL` before deployment. This is a release candidate, not a certified or fully audited production release. Run `npm run release:check` before publishing; commit the generated lockfile to enable the CI workflow.
+## Destaques do site
 
+- **Developer Room** — estação de trabalho interativa em 3D: a cena por trás do software.
+- **Hardware Lab** — vista explodida de um processador, camada por camada, com
+  registradores, flags e resultado em 8 bits.
+- **Projetos selecionados** — No Distraction, DietIA, Space Invaders,
+  Processador/CPU em Verilog, Olimpíadas em C e Algorithms & Paradigms.
+- **Stack, trajetória e formação** — linguagens, ferramentas, experiências e certificações.
 
-Veja [RC2-NOTES.md](RC2-NOTES.md) para as mudanças e pendências desta revisão.
+## Stack do projeto
+
+- **[Vite](https://vite.dev/)** — build e servidor de desenvolvimento
+- **[Three.js](https://threejs.org/)** — cenas 3D interativas (WebGL)
+- **[GSAP](https://gsap.com/)** — animações e movimento cinematográfico
+- **HTML · CSS · JavaScript** — sem framework de UI, direto na plataforma web
+- **[Vercel](https://vercel.com/)** — deploy contínuo a partir da branch `main`
+
+## Rodando localmente
+
+Pré-requisito: **Node.js** `^20.19.0` ou `>=22.12.0`.
+
+```bash
+npm ci        # instala as dependências (usa o package-lock.json)
+npm run dev   # servidor de desenvolvimento do Vite
+```
+
+Outros scripts:
+
+```bash
+npm run build         # build de produção em dist/
+npm run preview       # pré-visualiza o build
+npm run check         # verificações do projeto (tools/check.mjs)
+npm run release:check # check + auditoria + build + verificação do dist
+```
+
+## Estrutura
+
+```text
+.
+├── index.html        # Página única do portfólio (pt-BR)
+├── src/              # Código-fonte: estilos, cenas 3D e interações
+├── public/           # Assets públicos (imagens, social card)
+├── tools/            # Scripts de verificação e release
+├── vite.config.js    # Configuração do Vite
+└── vercel.json       # Configuração de deploy
+```
+
+## Deploy
+
+Publicado na **Vercel**: [edsg-portfolio.vercel.app](https://edsg-portfolio.vercel.app).
+Todo push na branch `main` gera um novo deploy de produção automaticamente.
+
+## Autor
+
+**Eduardo Souza Guimarães** — Aracaju, Sergipe, Brasil
+
+- GitHub: [@EdmSouza](https://github.com/EdmSouza)
+- LinkedIn: [eduardosguimaraes](https://www.linkedin.com/in/eduardosguimaraes/)
+- Organização: [Souza-devs](https://github.com/Souza-devs)
+
+<div align="center">
+
+<sub>© Eduardo Souza Guimarães · Feito com curiosidade que vira código.</sub>
+
+</div>
